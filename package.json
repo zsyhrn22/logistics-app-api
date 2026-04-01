@@ -1,8 +1,8 @@
 {
-  "name": "boilerplate-nestjs-app",
+  "name": "logistics-app-api",
   "version": "0.0.1",
   "description": "",
-  "author": "",
+  "author": "zsyhrn22",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

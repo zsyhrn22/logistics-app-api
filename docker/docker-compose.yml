@@ -1,4 +1,4 @@
-name: boilerplate-nestjs-app
+name: logistics-app-api
 
 services:
   app:
